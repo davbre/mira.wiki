@@ -25,10 +25,12 @@ Consider a function index of an MD5 hash of the value, or use full text indexing
 
 One solution is to instruct Mira not to index the column by specifying the following within the corresponding field object in the datapackage.json file:
 
+<pre>
     {
         "name" : "name_of_your_long_string_variable",
         "type": "string",
-        **"mira": {**
-            **"index": false**
-        **}**
+        <strong>"mira": {
+            "index": false
+        }</strong>
     }
+</pre>
